@@ -1,0 +1,7 @@
+<svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="56" height="56" rx="14" fill="#fff" stroke="#dadce0" stroke-width="1.5"/>
+  <path d="M28 7L33.5 19.5L47 20.5L37.5 29L40.5 42.5L28 35.5L15.5 42.5L18.5 29L9 20.5L22.5 19.5Z" fill="#f9ab00"/>
+  <text x="28" y="32" text-anchor="middle" font-size="17" font-family="serif" fill="black">🤔</text>
+  <text x="40" y="19" font-size="10" font-weight="700" fill="#3a5f94" font-family="Roboto,sans-serif">?</text>
+  <text x="45" y="28" font-size="8" font-weight="700" fill="#3a5f94" font-family="Roboto,sans-serif" opacity=".6">?</text>
+</svg>

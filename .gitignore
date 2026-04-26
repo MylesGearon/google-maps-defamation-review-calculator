@@ -1,0 +1,11 @@
+node_modules/
+dist/
+web-ext-artifacts/
+*.log
+*.zip
+.DS_Store
+
+# Local agent / internal docs (not for publication)
+CLAUDE.md
+TODO.md
+docs/superpowers/

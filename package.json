@@ -1,0 +1,20 @@
+{
+  "name": "google-maps-defamation-review-calculator",
+  "version": "0.1.0",
+  "description": "Browser extension that injects an adjusted rating widget into Google Maps.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm run bundle && npm run package",
+    "bundle": "esbuild src/content.js --bundle --format=iife --outfile=dist/content.bundle.js",
+    "package": "rm -f dist/google-maps-defamation-review-calculator.zip && zip -r dist/google-maps-defamation-review-calculator.zip manifest.json dist/content.bundle.js styles.css icons/*.png",
+    "dev": "npm run build -- --watch",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "jsdom": "^25.0.0",
+    "vitest": "^2.1.0"
+  }
+}

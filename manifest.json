@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Google Maps Defamation Review Calculator",
+  "version": "0.1.0",
+  "description": "Shows an adjusted Google Maps rating that accounts for reviews removed due to defamation complaints.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": ["storage"],
+  "content_scripts": [{
+    "matches": ["*://www.google.com/maps/*", "*://www.google.de/maps/*"],
+    "js": ["dist/content.bundle.js"],
+    "css": ["styles.css"],
+    "run_at": "document_idle"
+  }],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "grc@mylesgearon.com",
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}
